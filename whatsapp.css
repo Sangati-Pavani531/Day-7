@@ -1,0 +1,24 @@
+.chat{
+    background-color: aqua;
+    width: 30vw;
+    height: 70vh;
+    padding: 5px;
+}
+.p{
+    color: black;
+    background-color:lightpink;
+    border-radius: 4px;
+    
+}
+.s{
+    color: white;
+    background-color:darkslategray;
+    border-radius: 5px;
+    text-align: end;
+}
+.v{
+    color: white;
+    background-color:seagreen;
+    align-items: start;
+    border-radius: 5px;
+}
